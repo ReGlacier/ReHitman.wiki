@@ -7,7 +7,12 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "ReHitman_ImGui-Debug-Menu.md",
+      "ReHitman_Installation-Instructions.md",
+      "ReHitman_VFTable-Generator.md",
+      "ReHitman_ZIP-Free-File-System.md",
+      "GUI-API.md"
     ]
   },
   "separator": "_",
