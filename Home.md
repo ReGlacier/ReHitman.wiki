@@ -4,7 +4,7 @@
 ### FAQ
  * [FAQ 1]
  * [Installation Instruction](./ReHitman_Installation-Instructions)
- * [ImGui Debug Menu](./ReHitman_ImGui-Debug-Menu)
+ * [ImGui Debug Menu Usage](./ReHitman_ImGui-Debug-Menu)
 ### Features
  * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
 ### Tools
