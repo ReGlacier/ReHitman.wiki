@@ -1,6 +1,5 @@
   * [Home](./Home)
   * ReHitman
-
     * [FAQ]
         * [Installation Instructions](./ReHitman_Installation-Instructions)
     * [ImGui Debug Menu Usage](./ReHitman_ImGui-Debug-Menu)
