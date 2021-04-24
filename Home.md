@@ -2,7 +2,6 @@
 
 ## ReHitman
 ### FAQ
- * [FAQ 1]
  * [Installation Instruction](./ReHitman_Installation-Instructions)
  * [ImGui Debug Menu Usage](./ReHitman_ImGui-Debug-Menu)
 ### Features
