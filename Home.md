@@ -3,7 +3,6 @@
 ## ReHitman
 ### FAQ
  * [FAQ 1]
-### Usage
  * [Installation Instruction](./ReHitman_Installation-Instructions)
  * [ImGui Debug Menu](./ReHitman_ImGui-Debug-Menu)
 ### Features
