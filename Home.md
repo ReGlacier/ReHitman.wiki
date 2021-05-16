@@ -3,7 +3,7 @@
 ## ReHitman
 ### FAQ
  * [Installation Instruction](./ReHitman_Installation-Instructions)
- * [How to Run/Open ReHitman](./ReHitman/wiki/How-to-Run-ReHitman)
+ * [How to Run/Open ReHitman](./How-to-Run-ReHitman)
  * [ImGui Debug Menu Usage](./ReHitman_ImGui-Debug-Menu)
 ### Features
  * [ZIP Free File System](./ReHitman_ZIP-Free-File-System)
