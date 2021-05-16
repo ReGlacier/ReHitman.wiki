@@ -12,7 +12,3 @@ Offsets are different on each build, thus why we only support the one at the mom
 ---------------
  * HM3CoreKill.dll
  * Launcher.exe
-
-## 3. Run Launcher.exe
- * If you get a MSVCP140.dll or VCRUNTIME140D.dll error, ensure you have the latest C++ runtime's installed.
- * When launching the launcher, a CMD window will open and start printing. Don't be alerted this is just our output to log.
