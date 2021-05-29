@@ -20,7 +20,7 @@
 		DisableOptions 0
 	; BuildTag, unsure how this is used, if uncommented, it will freeze the game on boot.
 	; BuildTag Release
-
+`
 [CONFIGURATION]
 	; WantBlood 1 enables blood.
 		WantBlood 1
@@ -171,4 +171,3 @@
 	
 [TESTING]
 	PixelAspect 1.0
-`
