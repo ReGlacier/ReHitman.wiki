@@ -16,6 +16,10 @@ Imported Script Functions table declares in-mission script, their name and callb
 Scripts
 -------
 
+**2023 update**: new reversal is here https://gist.github.com/DronCode/fe7e03731af4358cbde272c419ce3f56
+
+Old repr (maybe it will be useful)
+
 Base entry is represented by the structure (not final view):
 
 ```
